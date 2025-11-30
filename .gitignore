@@ -1,0 +1,42 @@
+# ===============================================
+# Unity Tarafından Üretilen Klasörler (Otomtik olarak yeniden oluşturulur)
+# ===============================================
+
+# Çok büyük ve kritik hata kaynağı olan klasörler
+/[Ll]ibrary/
+/[Ll]ogs/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+
+# Hata veren büyük dosya önbellek klasörleri
+/[Ll]ibrary/[Pp]ackage[Cc]ache
+/[Ll]ibrary/[Aa]rtifactDB
+
+# ===============================================
+# Proje ve Kullanıcı Ayarları
+# ===============================================
+
+# Kişiye özel ayarlar
+/[Uu]ser[Ss]ettings/
+
+# IDE tarafından üretilen dosyalar
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+.vscode/
+
+# ===============================================
+# Diğer Gereksiz Dosyalar
+# ===============================================
+
+# Sistem dosyaları
+*.DS_Store
+
+# Build çıktıları ve geçici dosyalar
+*.pdb
+*.pid
